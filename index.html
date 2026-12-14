@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phillip Kononenko | AI Engineer</title>
+<meta name="description" content="AI engineer and co-founder based in Golden, Colorado. Live sports intelligence at Owl AI, selected projects and experience.">
+<link rel="stylesheet" href="style.css">
+<body id="home"><div class="page-meter" aria-hidden="true"></div>
+<header><a href="#home" aria-label="Phillip Kononenko home"><svg width="49" height="34" viewBox="0 0 49 34" fill="currentColor"><path fill-rule="evenodd" d="M1 32V2H15A10 10 0 0 1 15 22H8V32ZM8 9V15H15A3 3 0 0 0 15 9Z"/><path d="M26 2H33V14L42 2H49L38 17L49 32H41L33 21V32H26Z"/></svg></a>
+<nav><a href="#work">Work</a><a href="#about">About</a><a href="#resume">Résumé</a><a href="#writing">Writing</a></nav>
+<div class="actions"><button id="swatch" popovertarget="palettes" aria-label="Choose color palette" title="Choose color palette"></button>
+<div popover id="palettes">
+  <small>Color palette</small>
+  <button data-palette="ember">Vermilion &amp; Ice</button>
+  <button data-palette="ocean">Cobalt &amp; Gold</button>
+  <button data-palette="orchid">Orchid &amp; Mint</button>
+  <button data-palette="desert">Amber &amp; Sage</button>
+</div>
+<button id="theme" aria-label="Switch color theme"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></button><a class="pill" href="#contact">Get in touch ↗</a></div></header>
+<main>
+<div class="hero">
+<div class="copy">
+  <a class="identity" href="#about">
+    <img src="portrait.jpeg" alt="" width="52" height="52">
+    <div><small>AI engineer</small><div>Golden, Colorado</div></div>
+  </a>
+  <h1 aria-label="Phillip Kononenko"><span class="name"><b>Phillip</b></span> <span class="name"><b>Kononenko<span>.</span></b></span></h1>
+  <p>At <a href="#owl">Owl AI</a>, I built <a href="#storyline">Storyline</a>, a second screen that uses live AI to catch details sports broadcasters might miss on air. I also co-founded <a href="#career-planlli">Planlli</a>.</p>
+  <div class="actions"><a class="pill primary" href="#work">Explore my work　↓</a><a href="#resume">Résumé　↘</a></div>
+</div>
+<figure>
+  <canvas aria-label="An interactive sculpture of light. Drag to rotate." tabindex="0"></canvas>
+  <figcaption><button id="motion">Ⅱ Pause</button> <span> / </span> Drag to rotate</figcaption>
+</figure>
+<div class="base"><a href="https://github.com/PhilKononenko01">GitHub ↗</a><a href="https://linkedin.com/in/phillip-kononenko-2a448724a">LinkedIn ↗</a><a href="mailto:phkon007@gmail.com">Email ↗</a></div>
+</div>
+<section id="work">
+  <div class="tools">
+    <button class="project-palette" popovertarget="palettes" aria-label="Change project colors" title="Change project colors"></button>
+    <button class="playback" aria-label="Pause animations" title="Pause animations">Ⅱ</button>
+  </div>
+  <div class="work-intro">
+    <small>01 / Projects</small>
+    <h2><span class="work-title">Selected work<span>.</span></span></h2>
+    <div class="index">
+      <a href="#storyline">01　Storyline ↓</a>
+      <a href="#trip">02　Trip Buddy ↓</a>
+      <a href="#agents">03　Pac-Man AI ↓</a>
+    </div>
+  </div>
+  <article id="storyline">
+    <div class="scene">
+      <div class="art">
+        <canvas aria-label="Simulated soccer broadcast with a match clock, scoreboard and live audio waveform"></canvas>
+        <small>Fig. 01　 /　 Broadcast simulation</small>
+      </div>
+      <div class="story">
+        <small>01 / 03　 ·　 Owl AI</small>
+        <h3>Storyline<span>.</span></h3>
+        <p class="lead">Live AI in the broadcast booth.</p>
+        <p>When you're calling a game, you can't catch everything. I built Storyline to watch and listen to the live broadcast alongside you. On a second screen, it highlights details you might have missed and gives you new information to share on air.</p>
+        <ul><li>Go</li><li>React</li><li>Vue</li><li>GKE</li><li>Spanner</li></ul>
+        <div class="actions"><a class="pill primary" href="https://storyline.owl.ai/">Visit Storyline ↗</a><a href="#owl">More at Owl AI ↓</a></div>
+      </div>
+      <div class="insights">
+        <div class="choices" role="group" aria-label="Explore the Storyline pipeline">
+          <button>SRT feed</button><button>Video + audio</button><button>On air</button>
+        </div>
+        <div aria-live="polite">
+          <p>I designed Storyline's architecture and built the Go services that ingest the live broadcast over Secure Reliable Transport (SRT).</p>
+          <p>I built the multimodal pipeline that processes video and audio together. The AI sees what the cameras show and hears what's being said on the broadcast.</p>
+          <p>I built the second screen in React and Vue so broadcasters can see new insights at a glance and share them on air. I also built a research agent that curates data about each event.</p>
+        </div>
+      </div>
+    </div>
+  </article>
+  <article id="trip">
+    <div class="scene">
+      <div class="art">
+        <canvas aria-label="Illustrative mountain route connecting three stops"></canvas>
+        <small>Fig. 02　 /　 Route study</small>
+      </div>
+      <div class="story">
+        <small>02 / 03　 ·　 Full-stack team project</small>
+        <h3>Trip Buddy<span>.</span></h3>
+        <p class="lead">Who else is going your way?</p>
+        <p>Six of us at CU Boulder built Trip Buddy so drivers could fill empty seats and split the cost of gas. I built the profile and settings pages and coordinated testing when we put the app together.</p>
+        <ul><li>Node.js</li><li>PostgreSQL</li><li>EJS</li><li>Docker</li></ul>
+        <div class="actions"><a class="pill primary" href="https://github.com/LucasDrager/CSCI-3308-Group-5-Final-Project">View repository ↗</a></div>
+      </div>
+      <div class="insights">
+        <div class="choices" role="group" aria-label="Explore the Trip Buddy journey">
+          <button>Profile</button><button>Route</button><button>Pickup</button>
+        </div>
+        <div aria-live="polite">
+          <p>I connected both pages to our API. When riders updated their profiles, the app saved the changes for their next trip.</p>
+          <p>Drivers post a trip once. Anyone considering a seat can check the route on Google Maps before joining.</p>
+          <p>The group can agree on a pickup spot in the ride chat. We added links to Venmo and PayPal so riders could pay the driver directly.</p>
+        </div>
+      </div>
+    </div>
+  </article>
+  <article id="agents">
+    <div class="scene">
+      <div class="art">
+        <canvas aria-label="Win rates across 10,000 held-out test games, grouped by outcome"></canvas>
+        <div class="score"><b>66.91%</b><small>Win rate</small><div class="legend">10,000 games</div></div>
+        <small>Fig. 03　 /　 1 dot = 1 test game</small>
+      </div>
+      <div class="story">
+        <small>03 / 03　 ·　 Reinforcement learning</small>
+        <h3>Pac-Man AI<span>.</span></h3>
+        <p class="lead">Can an agent win with an incomplete map?</p>
+        <p>Our agent had 100 turns to find two pellets. It discovered walls as it moved. Its opponent knew the maze but lost sight of the agent around corners. We set a 55% win target and beat it in all five training runs.</p>
+        <ul><li>Python</li><li>NumPy</li><li>Q-learning</li><li>BFS</li></ul>
+        <div class="actions"><a class="pill primary" href="https://github.com/PhilKononenko01/PacMan-AI-Game">View repository ↗</a><a href="https://github.com/PhilKononenko01/PacMan-AI-Game/blob/main/reports/hybrid-learning.md">Read results ↗</a></div>
+      </div>
+      <div class="insights">
+        <div class="choices" role="group" aria-label="Compare training results">
+          <button>Before tuning</button><button aria-pressed="true">After tuning</button>
+        </div>
+        <div aria-live="polite">
+          <p hidden>Before the extra training, our agent won 6,367 of 10,000 test games. Its opponent caught it 3,590 times. The remaining 43 games hit the turn limit.</p>
+          <p>After training against a mix of opponents, our agent won 6,691 games. Its opponent caught it 3,250 times. Another 59 games timed out. <a href="#writing">See what changed ↓</a></p>
+        </div>
+      </div>
+    </div>
+  </article>
+  <div class="next-up"><small>In progress</small><a href="#contact">My next project is still under wraps. <strong>Ask me about it ↗</strong></a></div>
+</section>
+<section id="about" aria-labelledby="about-title">
+  <div class="about-masthead"><small>02 / About me</small><span>Based in Golden, Colorado</span></div>
+  <div class="about-spread">
+    <figure class="about-portrait">
+      <div class="about-photo"><img src="portrait.jpeg" alt="Phillip Kononenko smiling beside the ocean in the warm sunset light" width="1060" height="1414" loading="lazy"></div>
+    </figure>
+    <div class="about-copy">
+      <h2 id="about-title">I'm Phillip<span>.</span></h2>
+      <p class="about-lead">I'm an AI engineer at Owl AI and a co-founder of Planlli. I study computer science and business at CU Boulder.</p>
+      <p>At Owl AI, I owned Storyline from the first architecture decisions through rollout. I built the live video and audio pipeline and the interface broadcasters use. I also ran client demos, so I got to hear what needed changing directly from the people using it.</p>
+      <p>Sports have always been a big part of my life. I play pickleball, and now Major League Pickleball and the PPA use a platform I built to review disputed calls.</p>
+      <p>If my friends are getting a soccer or volleyball game together, I'm in. I'm also into football and bodybuilding. Living in Golden means I can spend my weekends skiing or hiking.</p>
+      <p>I love reading about the history of the places I visit. I also keep up with new technology, especially what people are building with AI.</p>
+    </div>
+  </div>
+</section>
+
+<section id="resume" class="career" aria-labelledby="career-heading">
+  <div class="career-heading">
+    <div><small>03 / Experience</small><h2 id="career-heading">Résumé<span>.</span></h2></div>
+    <svg class="career-wave" aria-hidden="true" viewBox="0 0 500 140" preserveAspectRatio="none" fill="none">
+      <defs><linearGradient id="thread"><stop stop-color="var(--red)"/><stop offset="1" stop-color="var(--accent)"/></linearGradient></defs>
+    </svg>
+    <a class="pill career-download" download="Phillip Kononenko Resume.pdf" href="resume.pdf">Download résumé <span aria-hidden="true">↘</span><small>PDF</small></a>
+  </div>
+
+  <div class="career-layout">
+    <nav class="career-timeline" aria-label="Explore my experience">
+      <a class="career-entry" href="#owl" id="career-tab-owl" data-career="owl"><span class="career-date">2025 to present</span><span class="career-company">Owl AI</span><span class="career-role">AI/ML Engineer Intern</span><span class="career-place">Boulder, Colorado</span></a>
+      <a class="career-entry" href="#career-planlli" id="career-tab-planlli" data-career="career-planlli"><span class="career-date">2025 to present</span><span class="career-company">Planlli</span><span class="career-role">Co-founder &amp; Software Engineer</span><span class="career-place">Golden, Colorado</span></a>
+      <a class="career-entry" href="#career-education" id="career-tab-education" data-career="career-education"><span class="career-date">Expected spring 2027</span><span class="career-company">CU Boulder</span><span class="career-role">Computer Science &amp; Business</span></a>
+      <a class="career-entry" href="#career-side" id="career-tab-side" data-career="career-side"><span class="career-date">Client and team work</span><span class="career-company">Projects</span><span class="career-role">Software and AI</span></a>
+      <a class="career-entry" href="#career-skills" id="career-tab-skills" data-career="career-skills"><span class="career-date">Engineering</span><span class="career-company">Skills</span><span class="career-role">Languages and tools</span></a>
+    </nav>
+    <div class="career-panels">
+      <div class="career-panel" id="owl" aria-labelledby="career-tab-owl">
+        <div class="career-panel-kicker"><small>01 / 05</small><span class="career-status">Current role</span></div>
+        <h3>Owl AI<span>.</span></h3>
+        <p class="career-panel-role">AI/ML Engineer Intern <span>·</span> 2025 to present</p>
+        <p class="career-lead">I started at Owl AI as a data annotator. Today I build software and AI solutions for sports, broadcasting and media.</p>
+        <p class="career-body">I led development of Storyline and built the challenge review platform for Major League Pickleball and the PPA. I also test AI agents, fine-tune vision models and build tools for speech translation and mobile line calling.</p>
+        <div class="career-projects" aria-label="Projects at Owl AI">
+          <details class="career-project" open><summary><span class="career-project-name"><small>01</small>Storyline</span><span class="career-project-kind">Live multimodal AI</span></summary><div class="career-project-content"><p>I designed Storyline's architecture and built the Go services that ingest the SRT stream. My multimodal pipeline analyzes its video and audio as the game unfolds.</p><p>I built the second-screen interface in React and Vue and demoed it to clients. I also developed the research agent that curates event data.</p><ul class="career-tags" aria-label="Storyline technology"><li>Go</li><li>React</li><li>Vue</li><li>Tailwind CSS</li><li>GKE</li><li>Spanner</li></ul><a class="career-text-link" href="https://storyline.owl.ai/">Visit Storyline <span aria-hidden="true">↗</span></a></div></details>
+          <details class="career-project"><summary><span class="career-project-name"><small>02</small>Agent evaluation</span><span class="career-project-kind">Python &amp; regression testing</span></summary><div class="career-project-content"><p>I wrote a Python test suite that gives the agent the same tasks after each change. Comparing the answers across versions helps us spot regressions.</p><ul class="career-tags" aria-label="Agent evaluation technology"><li>Python</li><li>Automated evaluation</li><li>Regression testing</li></ul></div></details>
+          <details class="career-project"><summary><span class="career-project-name"><small>03</small>Parliament</span><span class="career-project-kind">Broadcast ingestion</span></summary><div class="career-project-content"><p>I designed and built a near-real-time ingestion system that routes live broadcasts over SRT through MediaMTX into the production video platform.</p><p>I also built the Collections page, its backend retrieval and grouping logic, and the local database changes for playlists and video collections.</p><ul class="career-tags" aria-label="Parliament technology"><li>SRT</li><li>MediaMTX</li><li>Full-stack engineering</li><li>Data ingestion</li></ul></div></details>
+          <details class="career-project"><summary><span class="career-project-name"><small>04</small>Owl Edge</span><span class="career-project-kind">iOS &amp; Android</span></summary><div class="career-project-content"><p>I built and tested the court setup controls and a feed of video clips for reviewing line calls on iOS and Android.</p><ul class="career-tags" aria-label="Owl Edge technology"><li>React Native</li><li>Expo</li><li>iOS</li><li>Android</li></ul></div></details>
+          <details class="career-project"><summary><span class="career-project-name"><small>05</small>Challenge review</span><span class="career-project-kind">MLP &amp; PPA</span></summary><div class="career-project-content"><p>I built the review screens and access controls for the audit platform. I used Clerk to restrict sign-in to approved email domains.</p><ul class="career-tags" aria-label="Challenge review technology"><li>Clerk</li><li>Access control</li><li>Full-stack engineering</li></ul></div></details>
+          <details class="career-project"><summary><span class="career-project-name"><small>06</small>Speech translation</span><span class="career-project-kind">Speech processing</span></summary><div class="career-project-content"><p>I used Microsoft VibeVoice to transcribe speech, a language model to translate the transcript and ElevenLabs to read it aloud in the new language.</p><ul class="career-tags" aria-label="Speech translation technology"><li>VibeVoice</li><li>ElevenLabs</li><li>ASR</li><li>TTS</li><li>GPU inference</li></ul></div></details>
+          <details class="career-project"><summary><span class="career-project-name"><small>07</small>Vision &amp; embeddings</span><span class="career-project-kind">Model benchmarks</span></summary><div class="career-project-content"><p>I fine-tuned and benchmarked computer vision models for sports video, including logo identification in high-speed footage.</p><p>I also compared EmbeddingGemma and Gemini Embedding 2 against labeled ground truth on an NVIDIA L4 GPU in a GCP virtual machine.</p><ul class="career-tags" aria-label="Model benchmarking technology"><li>Computer vision</li><li>EmbeddingGemma</li><li>Gemini Embedding 2</li><li>NVIDIA L4</li><li>GCP</li></ul></div></details>
+        </div>
+        <a class="career-text-link career-panel-footer" href="https://github.com/phillipK-owl">My Owl AI GitHub profile <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="career-panel" id="career-planlli" aria-labelledby="career-tab-planlli">
+        <div class="career-panel-kicker"><small>02 / 05</small><span class="career-status">Current role</span></div>
+        <h3>Planlli<span>.</span></h3><p class="career-panel-role">Co-founder &amp; Software Engineer <span>·</span> 2025 to present</p>
+        <p class="career-lead">I designed Planlli's web app and built the frontend and backend.</p>
+        <p class="career-body">I built the screens in React and TypeScript. On the server, I connected Next.js to Supabase, implemented sign-in and wrote the SQL queries behind the app.</p>
+
+        <ul class="career-tags" aria-label="Planlli technology"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Supabase</li><li>SQL</li><li>Authentication</li></ul>
+      </div>
+      <div class="career-panel" id="career-education" aria-labelledby="career-tab-education">
+        <div class="career-panel-kicker"><small>03 / 05</small><span>Expected Spring 2027</span></div>
+        <h3>CU Boulder<span>.</span></h3><p class="career-panel-role">B.A. in Computer Science <span>·</span> Minor in Business</p>
+        <p class="career-lead">I study computer science at the University of Colorado Boulder.</p>
+        <p class="career-body">My coursework covers artificial intelligence, data science and algorithms. My teammates and I built Trip Buddy for our software development class.</p>
+        <div class="career-note"><small>Foundations I use</small><p>Object-oriented programming, algorithm design, complexity analysis, graph algorithms, dynamic programming and probability.</p></div>
+        <a class="career-text-link" href="#agents">See my Pac-Man AI project <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="career-panel" id="career-side" aria-labelledby="career-tab-side">
+        <div class="career-panel-kicker"><small>04 / 05</small><span>Selected projects</span></div>
+        <h3>Projects<span>.</span></h3>
+        <div class="career-side-item"><small>2026 / Client website</small><h4>KOR</h4><p>I built this site for a client.</p></div>
+        <div class="career-side-item"><small>C++ / Data structures</small><h4>IMDb movie database</h4><p>I built a searchable movie database with hash tables and skip lists for storage, lookup and interactive browsing.</p></div>
+        <div class="career-side-item"><small>Python / Reinforcement learning</small><h4>Pac-Man AI</h4><p>I co-developed game-playing agents with Q-learning and breadth-first search. Our evaluation covered 10,000 held-out games and recorded a 66.91% Pac-Man win rate.</p><a class="career-text-link" href="#agents">Explore the results <span aria-hidden="true">↗</span></a></div>
+        <div class="career-side-item"><small>Full-stack / Team project</small><h4>Trip Buddy</h4><p>I built profile and settings features, connected the frontend to backend APIs, and coordinated development and integration testing with the team.</p><a class="career-text-link" href="#trip">Explore Trip Buddy <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <div class="career-panel" id="career-skills" aria-labelledby="career-tab-skills">
+        <div class="career-panel-kicker"><small>05 / 05</small><span>Tools &amp; methods</span></div>
+        <h3>Technical skills<span>.</span></h3>
+        <div class="career-skill-group"><h4>Languages</h4><ul class="career-tags"><li>Python</li><li>Go</li><li>TypeScript</li><li>JavaScript</li><li>C++</li><li>C</li><li>Java</li><li>SQL</li><li>HTML / CSS</li></ul></div>
+        <div class="career-skill-group"><h4>AI &amp; machine learning</h4><p>Multimodal pipelines, agent evaluation, retrieval-augmented generation, embeddings, computer vision, model fine-tuning, speech processing and reinforcement learning.</p><ul class="career-tags"><li>PyTorch</li><li>TensorFlow</li><li>Scikit-learn</li><li>NumPy</li><li>Matplotlib</li><li>Deepgram Nova-3</li><li>ElevenLabs</li><li>VibeVoice</li></ul></div>
+        <div class="career-skill-group"><h4>Web &amp; mobile</h4><ul class="career-tags"><li>React</li><li>Next.js</li><li>Vue</li><li>Tailwind CSS</li><li>Node.js</li><li>React Native</li><li>Expo</li><li>REST APIs</li><li>WebSockets</li><li>gRPC</li><li>Clerk</li></ul></div>
+        <div class="career-skill-group"><h4>Cloud &amp; data</h4><ul class="career-tags"><li>GCP</li><li>GKE</li><li>Kubernetes</li><li>Docker</li><li>Terraform</li><li>Spanner</li><li>Supabase</li><li>PostgreSQL</li><li>MySQL</li><li>Vector databases</li><li>SRT</li><li>MediaMTX</li></ul></div>
+        <div class="career-skill-group"><h4>Engineering</h4><p>System design, distributed services, concurrency, automated testing, access control, code review and CI/CD. I use Git, GitHub, Linux, Postman and pytest in development.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="writing">
+  <small>04 / Writing</small>
+  <div class="paper">
+    <div>
+      <h2>Where did 324 extra wins come from<span>?</span></h2>
+      <p>We gave our Pac-Man agent extra practice against a mix of opponents. Back on the same test schedule, it won 324 more games out of 10,000. Did one good run account for most of that gain?</p>
+      <p>All five runs improved. Run 2 gained 100 wins and run 4 gained just 13. Their final win rates were less than a percentage point apart. The starting scores explain the difference.</p>
+      <a href="https://github.com/PhilKononenko01/PacMan-AI-Game/blob/main/reports/hybrid-learning.md">Read the experiment report ↗</a>
+    </div>
+    <div class="plot">
+      <small>Win rate by training run</small>
+      <div class="plot-key">Before <em></em> After <em></em></div>
+      <div class="plot-rows"></div>
+      <div class="axis"><span>60%</span><span>65%</span><span>70%</span></div>
+      <p>Each run covers 2,000 test games per condition.</p>
+    </div>
+  </div>
+</section>
+<section id="contact">
+  <div class="signature" aria-hidden="true"></div>
+  <small>05 / Contact</small>
+  <h2>Get in touch<span>.</span></h2>
+  <div class="email"><a href="mailto:phkon007@gmail.com">phkon007@gmail.com ↗</a>
+  <button id="copy-mail" title="Copy email address" aria-label="Copy email address">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h1"/></svg>
+  </button><output></output></div>
+  <footer><div><b>Phillip Kononenko</b><div>Golden, CO　<time id="golden"></time></div></div>
+    <div class="links"><a href="https://linkedin.com/in/phillip-kononenko-2a448724a">LinkedIn ↗</a><a href="https://github.com/PhilKononenko01">Personal GitHub ↗</a><a href="https://github.com/phillipK-owl">Owl GitHub ↗</a></div>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+</section>
+</main>
+<script src="site.js"></script></body></html>
