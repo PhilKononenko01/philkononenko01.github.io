@@ -51,9 +51,10 @@ for(const art of document.querySelectorAll('.scene .art')){
 }
 const playbacks=document.querySelectorAll('.playback')
 function label(){
- motion.textContent=paused?'▷ Play':'Ⅱ Pause'
+ motion.textContent=paused?'Play':'Pause'
+ motion.classList.toggle('is-paused',paused)
  for(const playback of playbacks){
-  playback.textContent=paused?'▷':'Ⅱ'
+  playback.classList.toggle('is-paused',paused)
   playback.title=paused?'Play animations':'Pause animations'
   playback.setAttribute('aria-label',playback.title)
  }
@@ -840,7 +841,7 @@ rates.forEach(([before,after],index)=>{
  button.setAttribute('aria-label',summary+' '+before+'% to '+after+'%')
  button.onclick=()=>{
   for(const row of rows.children)row.setAttribute('aria-pressed',row===button)
-  output.textContent=summary+' '+before.toFixed(2)+'% → '+after.toFixed(2)+'%'
+  output.textContent=summary+' '+before.toFixed(2)+'% to '+after.toFixed(2)+'%'
  }
  rows.append(button)
 })
@@ -878,22 +879,31 @@ if(!reduced){
  if (!section) return;
  const timeline = section.querySelector('.career-timeline');
  const wave=section.querySelector('.career-wave')
+ const drawing=wave.querySelector('svg')
+ const cover=wave.querySelector('.wave-cover')
  const lines=Array.from({length:32},(_,i)=>{
   const path=document.createElementNS('http://www.w3.org/2000/svg','path')
   path.setAttribute('stroke','url(#thread)')
   path.setAttribute('stroke-opacity',.24+i/60)
-  path.setAttribute('pathLength',1)
-  wave.append(path)
+  drawing.append(path)
   return path
  })
+ // Rasterize the curves once and slide a single cover away on entry.
+ let drawnIndex=-1
  function trace(index,animate=true){
-  lines.forEach((path,i)=>{
-   const v=i/31
+  if(index!==drawnIndex){
+   drawnIndex=index
    const height=55+index*5
    const mid=176+index*18
-   path.setAttribute('d','M0 70 C90 70 110 '+(70-height+90*v)+' '+mid+' 70 S345 '+(70+height-126*v)+' 410 70 Q450 '+(48+48*v)+' 500 70')
-   if(animate&&!paused&&!reduced)path.animate([{strokeDasharray:'0 1'},{strokeDasharray:'1 1'}],{duration:980,delay:i*12,easing:'cubic-bezier(.22,.74,.2,1)',fill:'backwards'})
-  })
+   lines.forEach((path,i)=>{
+    const v=i/31
+    path.setAttribute('d','M0 70 C90 70 110 '+(70-height+90*v)+' '+mid+' 70 S345 '+(70+height-126*v)+' 410 70 Q450 '+(48+48*v)+' 500 70')
+   })
+  }
+  cover.getAnimations().forEach(animation=>animation.cancel())
+  if(animate&&!paused&&!reduced){
+   cover.animate([{transform:'translateX(-14%)'},{transform:'translateX(100%)'}],{duration:1100,easing:'cubic-bezier(.22,.74,.2,1)'})
+  }
  }
  const entries = [...timeline.querySelectorAll('[data-career]')];
  const panels = [...section.querySelectorAll('.career-panel')];
